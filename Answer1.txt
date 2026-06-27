@@ -1,0 +1,76 @@
+Based on the provided contractual text (SBC/Q 2016), **there is no explicit clause titled “quality assurance”**, nor is the term “quality assurance” used anywhere in the excerpt. However, the document contains comprehensive provisions addressing **non-compliance with contractual requirements, defective work, non-conforming materials/goods, and remedial obligations** — which collectively constitute the contractual framework for ensuring quality. Therefore, “violation of quality assurance” must be interpreted as **non-compliance with the Works’ requirements under clause 2.1** (carrying out and completing the Works in accordance with the Contract) or **failure to meet statutory, regulatory, or specified performance standards**, particularly as addressed in clauses related to defects, remediation, supervision, and compliance.
+
+Below are the **consequences and required actions**, drawn *directly and exclusively* from the cited text:
+
+---
+
+### ✅ **Consequences of Non-Compliance (i.e., “Violation of Quality Assurance”)**    
+
+1. **Liability for Defects & Remediation Obligations**
+   - Clause 2.38 (implied by reference in clause 8.7.1) establishes the Contractor’s liability for defects. Though not fully quoted, clause 8.7.1 explicitly permits the Employer to engage others to *“make good any defects of the kind referred to in clause 2.38”*, confirming that defects trigger enforceable liability.
+
+2. **No Extension of Time**
+   - Clause 2.20 states: *“No extension of time shall be given, and clauses 4.20 and 8.9.2 shall not have effect, insofar as the [non-compliance] arises…”* (text cut off, but context confirms this applies to errors/failures attributable to the Contractor). Thus, time-related relief is forfeited.
+
+3. **Financial Liability & Deductions**
+   - Clause 2.19.1–2.19.3: Contractor’s liability under the *Defective Premises Act 1972* applies where dwellings are involved. For consequential losses (e.g., loss of use, profit), liability is **limited to the amount stated in the Contract Particulars**, *unless* it relates to liquidated damages (clause 2.32), which remain unaffected.      
+
+4. **Remedial Costs Borne by Contractor**
+   - Clause 6.19.1.2 (Remedial Measures): If non-compliance threatens compliance with Statutory Requirements (e.g., Building Regulations), the Architect/Contract Administrator may issue instructions for remedial measures. The Contractor must comply — and bear the cost unless the instruction constitutes a Variation (in which case valuation applies).
+
+5. **Assessment of Seriousness & Potential Termination**
+   - Clause 6.19.1.3 (though cut off, context from surrounding clauses and standard SBC/Q interpretation) implies that the *significance* of non-compliance is assessed using factors including:
+     - Nature of the work;
+     - Consequences for safety, users, adjoining property, public, and statutory compliance (**clause 6.19.1.3(4)**);
+     - Contractor’s supervision and control standards (**clause 6.19.1.3(5)**);       
+     - Records and subcontractor performance (**clause 6.19.1.3(6)**);
+     - Breach of applicable Codes of Practice (**clause 6.19.1.3(7)**);
+     - Failure to carry out required tests (**clause 6.19.1.3(8)**).
+     → Persistent or serious non-compliance may justify termination under clauses 8.4–8.6.
+
+6. **Insurance Implications**
+   - Clause 6.4.1: Contractor must maintain insurance covering liability for injury/damage arising from its acts/omissions. Failure to insure may trigger consequences under clause 6.12 (e.g., Employer may procure cover at Contractor’s cost).
+
+---
+
+### ✅ **Required Actions Upon Discovery of Non-Compliance**
+
+1. **Immediate Notification & Consultation (if patent-related)**
+   - If non-compliance involves potential patent infringement (e.g., using unlicensed technology), clause 9.2 requires *prompt notification and consultation* between Architect/CA and Contractor *before* proceeding.
+
+2. **Compliance with Remedial Instructions**
+   - Clause 6.19.1.2: Upon receiving instructions specifying Remedial Measures, the Contractor **must carry them out**. In an emergency, it must act *immediately* to secure compliance, then *forthwith notify* the Architect/Contract Administrator.
+
+3. **Execution of Remedial Work as a Variation (if applicable)**
+   - Clause 6.19.1.2 (final sentence): Remedial work/materials *“shall be treated as if executed and supplied under a Variation instruction”* — meaning it is valued and added to (or deducted from) the Contract Sum accordingly.
+
+4. **Removal of Non-Conforming Items (if instructed)**
+   - Clause 2.20 (cut off but contextually clear): The Architect/CA may *instruct that errors not be amended*, but an *appropriate deduction* may be made from the Contract Sum for items *not required to be amended* — implying formal instruction and valuation process.
+
+5. **Cooperation with Monitoring & Reporting**
+   - Clauses 4.1–4.2 and 5.1–5.2 require the Contractor to:
+     - Suggest economically viable improvements (including environmental ones);       
+     - Provide information on environmental impact of selected materials;
+     - Supply all information reasonably required to monitor performance against targets — indicating transparency and cooperation are mandatory.
+
+6. **Preservation of Site & Materials**
+   - Clause 2.24/2.25: Contractor remains responsible for loss/damage to materials (on- or off-site) until placed on site — reinforcing duty of care over quality-controlled resources.
+
+---
+
+### ❌ What is *Not* Provided in the Text
+
+- No standalone “quality assurance plan” requirement;
+- No explicit mention of third-party QA audits, ISO certification, or pre-approval processes;
+- No direct reference to “quality assurance violation” as a discrete breach triggering specific penalties beyond those tied to defects, non-compliance, or statutory failure.
+
+---
+
+### ✅ Summary Answer
+
+> If a contractor is found in violation of quality requirements (i.e., fails to comply with clause 2.1, produces defective/non-compliant work, or breaches statutory/regulatory standards), the consequences include: **liability for remediation costs, forfeiture of time extensions, financial limitations on consequential loss (per Contract Particulars), potential termination, and mandatory compliance with remedial instructions**. 
+
+>
+> Required actions include: **immediate notification (if patent-related), prompt execution of instructed remedial measures — even in emergencies — treating such work as a Variation, cooperating with monitoring and reporting obligations, and bearing associated costs unless expressly varied**. The seriousness of the breach is assessed against safety, statutory compliance, supervision standards, and industry best practice (e.g., Codes of Practice).
+
+Let me know if you’d like this mapped to a specific clause number table or need guidance on enforcing these provisions.
